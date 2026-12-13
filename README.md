@@ -1,4 +1,4 @@
-# MeritSphere 🎓
+# MeritSphere
 
 A web app that helps students in Pakistan choose a university, even before their final results are out.
 
@@ -42,6 +42,7 @@ Each mark is marked **Final**, **Expected** or **Unknown**, and every result sho
 
 - **Umar Draz**
 - **Areej Fatima**
+  
 Department of Computer Science, Qarshi University, Lahore
 
 ## Status
