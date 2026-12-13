@@ -20,7 +20,6 @@ You enter the marks you already have. MeritSphere does the rest:
 
 Each mark is marked **Final**, **Expected** or **Unknown**, and every result shows its source and year.
 
-> MeritSphere gives estimates, not promises. Admission is never guaranteed.
 
 ## Tech Stack
 
